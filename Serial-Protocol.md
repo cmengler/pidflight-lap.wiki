@@ -4,7 +4,7 @@ The PIDflight Lap protocol uses a slightly modified version of the [Multiwii Ser
 
 By default all lap timers are activated on power up. (i.e. do not require **MSP_ACTIVATE** to be sent)
 
-## initialisation
+## Initialisation
 
 * Open serial connection to lap timing device(s).
   * **Baud rate**: 115200
