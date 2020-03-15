@@ -1,3 +1,3 @@
 Welcome to the PIDflight Lap wiki!
 
-* [PIDflight Lap Protocol](SerialProtocol)
+* [PIDflight Lap Protocol](Serial-Protocol)
